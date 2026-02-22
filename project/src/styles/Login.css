@@ -1,0 +1,154 @@
+/* Login Page Container */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to right, #e0eafc, #cfdef3);
+  padding: 20px;
+}
+
+/* Left Side Text */
+.header-content {
+  flex: 1;
+  max-width: 500px;
+  padding-right: 40px;
+}
+
+.header-content h1 {
+  font-size: 42px;
+  color: #2a2a72;
+  margin-bottom: 15px;
+}
+
+.header-content h2 {
+  font-size: 18px;
+  color: #444;
+  line-height: 1.5;
+}
+
+/* Login Box */
+.login-box {
+  flex: 1;
+  max-width: 400px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Title */
+.popup-header {
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #2a2a72;
+}
+
+/* Labels */
+.login-box label {
+  display: block;
+  margin-top: 12px;
+  font-size: 14px;
+  color: #333;
+}
+
+/* Inputs */
+.login-box input,
+.login-box select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.login-box input:focus,
+.login-box select:focus {
+  outline: none;
+  border-color: #2a2a72;
+}
+
+/* Button */
+.login-btn {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background: #2a2a72;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.login-btn:hover {
+  background: #1e1e56;
+}
+
+/* Links */
+.forgotpassword,
+.toggle-signup {
+  margin-top: 10px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.forgotpassword span,
+.toggle-signup span {
+  color: #2a2a72;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.forgotpassword span:hover,
+.toggle-signup span:hover {
+  text-decoration: underline;
+}
+
+/* Error */
+.error-message {
+  color: red;
+  margin-top: 10px;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* Footer */
+#footer {
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+  font-size: 13px;
+  color: #666;
+}
+
+.socialmedia {
+  margin-top: 8px;
+}
+
+.icon {
+  width: 24px;
+  margin: 0 8px;
+  cursor: pointer;
+}
+
+.icon:hover {
+  transform: scale(1.1);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .header-content {
+    padding-right: 0;
+    margin-bottom: 30px;
+  }
+}

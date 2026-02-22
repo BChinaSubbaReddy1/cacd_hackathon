@@ -1,0 +1,58 @@
+.homeContainer {
+  padding: 20px;
+}
+
+.homeHeader h2 {
+  color: #f1f5f9;
+  margin-bottom: 10px;
+}
+
+.homeHeader p {
+  color: #94a3b8;
+  margin-bottom: 30px;
+}
+
+.homeFeatures {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.featureCard {
+  background-color: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #1e293b;
+  transition: 0.3s;
+}
+
+.featureCard:hover {
+  transform: translateY(-5px);
+  border-color: #2563eb;
+}
+
+.featureCard h3 {
+  color: #2563eb;
+}
+
+.featureCard p {
+  color: #cbd5e1;
+}
+
+.quickLinks {
+  margin-top: 25px;
+}
+
+.quickLinks button {
+  padding: 10px 18px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.quickLinks button:hover {
+  background-color: #1d4ed8;
+}

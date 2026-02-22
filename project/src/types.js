@@ -1,0 +1,5 @@
+export const UserRole = {
+  ADMIN: "ADMIN",
+  SECURITY_ANALYST: "SECURITY_ANALYST",
+  SYSTEM_OWNER: "SYSTEM_OWNER"
+};

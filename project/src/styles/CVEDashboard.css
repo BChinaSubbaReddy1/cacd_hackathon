@@ -1,0 +1,69 @@
+.cveDashboardContainer {
+  padding: 20px;
+}
+
+.cveDashboardContainer h2 {
+  color: #f1f5f9;
+}
+
+.cveDashboardContainer p {
+  color: #94a3b8;
+}
+
+.cveTableContainer {
+  overflow-x: auto;
+}
+
+.cveTable {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1e293b;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.cveTable th {
+  background-color: #111827;
+  color: #94a3b8;
+  padding: 14px;
+  text-transform: uppercase;
+  font-size: 12px;
+}
+
+.cveTable td {
+  padding: 14px;
+  border-bottom: 1px solid #334155;
+  color: #e2e8f0;
+}
+
+.cveTable tr:hover {
+  background-color: #334155;
+}
+
+/* Risk Badges */
+.risk-badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.risk-critical {
+  background-color: #ef4444;
+  color: white;
+}
+
+.risk-high {
+  background-color: #f97316;
+  color: white;
+}
+
+.risk-medium {
+  background-color: #eab308;
+  color: black;
+}
+
+.risk-low {
+  background-color: #22c55e;
+  color: white;
+}
